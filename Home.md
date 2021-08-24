@@ -25,4 +25,16 @@ Draw.io | C:\Program Files\draw.io
 OBS Studio | C:\Program Files\obs-studio\bin\64bit
 WinSCP | C:\Program Files (x86)\WinSCP
 GitHub Desktop | C:\Users\MarkoM\AppData\Local\GitHubDesktop
+Microsoft Office 2016 EN | C:\Program Files\Microsoft Office\Office16
+Storyboarder | 
 
+### Microsoft Office 2016 - Mukautettu asennus
+
+Toimistosovelluksista asennettiin 64-bittinen versiot, paikallisesti suoritettavaksi (Run All from my computer)
+
+* Access
+* Excel
+* Word
+* PowerPoint
+* Office Tools
+* Office Shared Features
