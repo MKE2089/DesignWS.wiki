@@ -11,7 +11,7 @@ Verkokortti | NAT
 Kiintolevy | 60 Gb / split
 Käyttöjärjestelmä | Windows 10 Enterprise `21H1` sekä VMWARE Tools:n laiteohjaimet
 
-Käyttäjätunnus | `MarkoM`
+Käyttäjätunnus | `MarkoM` |
 Salasana | `Q2werty`
 
 ## Asennetut sovellukset
